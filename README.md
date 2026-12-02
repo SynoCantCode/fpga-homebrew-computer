@@ -4,6 +4,10 @@ A computer I built from scratch on a Tang Nano 20K FPGA. The CPU, the graphics c
 
 Still in progress.
 
+## Documentation
+
+- [Architecture document, version 0.6](docs/fpga-computer-architecture.pdf) (PDF): requirements, hardware diagrams, the memory map, the software and the assembler, with a clickable architecture map inside
+
 ## What it has
 
 Hardware
