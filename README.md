@@ -4,6 +4,14 @@ A computer I built from scratch on a Tang Nano 20K FPGA. The CPU, the graphics c
 
 Still in progress.
 
+![The computer at my desk: its own desktop on the screen, driven by the board](docs/images/desk-setup.jpg)
+
+*The computer at my desk, running its own desktop on the monitor.*
+
+![The running board: the Tang Nano 20K on a breadboard with its Ethernet module](docs/images/board-running.jpg)
+
+*The board running: the Tang Nano 20K on a breadboard, with HDMI out and the Ethernet module on the right.*
+
 ## Documentation
 
 - [Architecture document, version 0.7](docs/fpga-computer-architecture.pdf) (PDF): requirements, hardware diagrams, the memory map, the software and the assembler, with a clickable architecture map and photos of the computer inside
