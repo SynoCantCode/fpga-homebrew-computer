@@ -6,7 +6,7 @@ Still in progress.
 
 ## Documentation
 
-- [Architecture document, version 0.6](docs/fpga-computer-architecture.pdf) (PDF): requirements, hardware diagrams, the memory map, the software and the assembler, with a clickable architecture map inside
+- [Architecture document, version 0.7](docs/fpga-computer-architecture.pdf) (PDF): requirements, hardware diagrams, the memory map, the software and the assembler, with a clickable architecture map and photos of the computer inside
 
 ## What it has
 
